@@ -1,0 +1,22 @@
+# Ignore raw data (large Retailrocket CSVs)
+data/raw/*
+!data/raw/.gitkeep
+
+# Ignore large intermediate processed CSVs, keep runtime CF assets
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/interaction_matrix.npz
+!data/processed/sampled_data.csv
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+
+# Ignore notebooks cache
+.ipynb_checkpoints/
+
+# Ignore virtual environment
+venv/
+.venv/
+
+models/*.pkl
