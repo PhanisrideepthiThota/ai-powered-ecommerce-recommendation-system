@@ -1,4 +1,4 @@
-# 🛒 GOTCHU! (LUFFY) — AI-Powered Polyglot E-Commerce Platform
+# 🛒 GOTCHU! — AI-Powered E-Commerce Platform
 
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.0-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Python-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
